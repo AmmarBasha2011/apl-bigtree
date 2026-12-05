@@ -1,0 +1,20 @@
+{
+  "name": "bigtree",
+  "package": "bigtree",
+  "version": "1.0.0",
+  "title": "مكتبة bigtree — مكتبة bigtree للغة APL للغة APL",
+  "description": "مكتبة bigtree للغة APL. كلمات عربية للغة APL تلف حزمة bigtree.",
+  "entry": "bigtree_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bigtree"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bigtree"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bigtree"
+}
